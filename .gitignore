@@ -49,3 +49,5 @@ $RECYCLE.BIN/
 .LSOverride
 Icon
 ._*
+# Files staged here only to attach to a Gmail draft; never committed (dev/CLAUDE.md, "Attaching files to Gmail")
+.attach/
